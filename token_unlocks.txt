@@ -1,2 +1,19 @@
-# No unlock data available - website may have changed structure
-# Last attempt: 2026-12-01T22:20:56.625574
+BTC: 04 Dec 26 04:52 PM
+ETH: 04 Dec 26 04:52 PM
+BNB: 04 Dec 26 04:52 PM
+SOL: 04 Dec 26 04:52 PM
+ZEC: 04 Dec 26 04:52 PM
+DOGE: 04 Dec 26 04:52 PM
+LINK: 04 Dec 26 04:52 PM
+WBT: 04 Dec 26 04:52 PM
+ADA: 04 Dec 26 04:52 PM
+NEAR: 04 Dec 26 04:52 PM
+BCH: 04 Dec 26 04:52 PM
+LTC: 04 Dec 26 04:52 PM
+AVAX: 06 Feb 27 03:00 AM
+SUI: 01 Jan 27 03:00 AM
+UNI: 04 Dec 26 04:52 PM
+BTW: 02 Jan 27 11:00 AM
+HBAR: 31 Dec 26 03:00 AM
+SHIB: 04 Dec 26 04:52 PM
+TAO: 04 Dec 26 04:52 PM
