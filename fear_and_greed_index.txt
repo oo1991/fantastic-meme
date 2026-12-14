@@ -1,6 +1,6 @@
-Scan Time: 2026-12-13T18:49:59.943035Z
-CoinMarketCap Fear & Greed Index: 7 (Extreme Fear)
-CryptoRank Fear & Greed Index: 7
+Scan Time: 2026-12-14T20:24:47.707036Z
+CoinMarketCap Fear & Greed Index: 6 (Extreme Fear)
+CryptoRank Fear & Greed Index: 6
 Altcoin Season Index: Could not find the Altcoin Season Index on the page. The structure of the page might have changed.
-CBBI Index: 22%
+CBBI Index: 23%
 USDT Cap: $171,809,482,237.01
